@@ -1,20 +1,20 @@
 {
-  "name": "schwab_py",
-  "package": "schwab-py",
-  "version": "1.0.0",
-  "title": "مكتبة schwab_py — مكتبة schwab للغة APL للغة APL",
-  "description": "مكتبة schwab للغة APL. كلمات عربية للغة APL تلف حزمة schwab.",
-  "entry": "schwab_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "schwab-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "schwab_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-schwab_py"
+ "name": "schwab_py",
+ "package": "schwab-py",
+ "version": "1.0.0",
+ "title": "مكتبة schwab_py للغة APL",
+ "description": "مكتبة schwab للغة APL. كلمات عربية للغة APL تلف حزمة schwab.",
+ "entry": "schwab_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "schwab-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "schwab_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-schwab_py"
 }
